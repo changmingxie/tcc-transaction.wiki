@@ -1,0 +1,1 @@
+![捐款微信二维码](https://github.com/changmingxie/aggregate-framework/blob/master/doc/weixin.png)
