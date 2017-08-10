@@ -1,0 +1,3 @@
+You can show your appreciation for Paint.NET and support future development by donating! We strongly feel that Paint.NET should remain free of charge as our gift to the online community. We ask for a donation of $15.00 U.S., but of course we appreciate any amount. Please note that donations to Paint.NET are not tax-deductible for income tax purposes.
+
+![捐款微信二维码](https://github.com/changmingxie/aggregate-framework/blob/master/doc/weixin.png)
