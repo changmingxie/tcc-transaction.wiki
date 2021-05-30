@@ -1,5 +1,5 @@
 ### tcc-transaction是什么
-tcc-transaction 是一款开源的微服务架构下的TCC型分布式事务解决方案，致力于提供高性能和简单易用的分布式事务服务。致力于为用户打造一站式的分布式解决方案。
+tcc-transaction 是一款开源的微服务架构下的TCC型分布式事务解决方案，致力于提供高性能和简单易用的分布式事务服务。
 
 TCC 业务由一个主业务服务和若干个从业务服务组成，主业务服务发起并完成整个业务活动，TCC 模式要求从服务提供三个接口：Try、Confirm、Cancel。
 ![tcc业务架构图](http://mmbiz.qpic.cn/mmbiz_jpg/LaW7jDBKBg3iblz5uL5tnnUknLawF7My3F9SUCAp1yibLaejrhIgRqibuXicqN4jU0Zn9eg67sgugYIiaQw0d7LgIMA/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1)
